@@ -59,6 +59,9 @@
             color: #333;
             font-weight: 300;
         }
+        .end {
+            text-align: right;
+        }
 
         /* Button Groups */
         .btn-group {
