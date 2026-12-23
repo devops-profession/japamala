@@ -1,0 +1,52 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ if .Title }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
+<meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<meta name="theme-color" content="{{ .Site.Params.themeColor | default "#FFC107" }}">
+
+<!-- PWA -->
+<link rel="manifest" href="{{ "manifest.json" | relURL }}">
+<link rel="apple-touch-icon" href="{{ "icons/icon-192.png" | relURL }}">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="{{ .Site.Title }}">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@100..900&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link href="{{ "assets/style.css" | relURL }}" rel="stylesheet">
+<style>
+  /* Language switcher styles */
+  .lang-switcher {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    z-index: 1100;
+    display: flex;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 6px 10px;
+    border-radius: 999px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    border: 1px solid #FFC107;
+  }
+  .lang-switcher a {
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    color: #5D4037;
+  }
+  .lang-switcher a.active {
+    background: #FFC107;
+    color: #3E2723;
+  }
+  .lang-switcher a:not(.active):hover {
+    background: #FFF3E0;
+  }
+</style>

@@ -1,0 +1,10 @@
+<nav class="lang-switcher" aria-label="{{ i18n "language" }}">
+  {{ range .AllTranslations }}
+    <a href="{{ .Permalink }}" 
+       class="{{ if eq .Lang $.Lang }}active{{ end }}"
+       hreflang="{{ .Lang }}"
+       lang="{{ .Lang }}">
+      {{ .Language.LanguageName }}
+    </a>
+  {{ end }}
+</nav>

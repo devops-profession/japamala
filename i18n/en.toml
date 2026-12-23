@@ -1,0 +1,11 @@
+[close]
+other = "Close"
+
+[language]
+other = "Language"
+
+[installApp]
+other = "Install App"
+
+[offlineReady]
+other = "Available offline"

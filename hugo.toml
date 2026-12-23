@@ -1,0 +1,36 @@
+baseURL = "https://example.com/"
+title = "Japamala"
+defaultContentLanguage = "ml"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+[params]
+  description = "പരിശുദ്ധ മാതാവിന്റെ ജപമാല - Holy Rosary prayers"
+  themeColor = "#FFC107"
+
+[languages]
+  [languages.ml]
+    languageCode = "ml"
+    languageName = "മലയാളം"
+    weight = 1
+    title = "ജപമാല"
+    contentDir = "content/ml"
+    [languages.ml.params]
+      description = "പരിശുദ്ധ മാതാവിന്റെ ജപമാല"
+
+  [languages.en]
+    languageCode = "en"
+    languageName = "English"
+    weight = 2
+    title = "Japamala"
+    contentDir = "content/en"
+    [languages.en.params]
+      description = "Holy Rosary of the Blessed Virgin Mary"
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

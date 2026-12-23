@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+<head>
+  {{- partial "head.html" . -}}
+</head>
+<body>
+  {{- partial "language-switcher.html" . -}}
+  {{- block "main" . }}{{ end -}}
+  {{- partial "modals.html" . -}}
+  <script src="{{ "assets/script.js" | relURL }}"></script>
+</body>
+</html>
