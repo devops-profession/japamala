@@ -1,4 +1,4 @@
-const CACHE_NAME = 'japamala-v1.0.001';
+const CACHE_NAME = 'japamala-v1.0.002';
 
 const urlsToCache = [
   '/',
